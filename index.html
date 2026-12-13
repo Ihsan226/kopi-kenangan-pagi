@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#010101">
+    <meta name="description" content="Kenangan Pagi, kedai kopi spesial yang hadir menemani hari libur dan akhir pekan Anda.">
+    <title>Kenangan Pagi | Teman Hari Libur</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Navigasi utama">
+        <a href="#home" class="navbar-logo">Kenangan<span>Pagi</span>.</a>
+
+        <div class="navbar-nav">
+            <a href="#home">Home</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="navbar-extra">
+            <button type="button" class="icon-button" id="search-toggle" aria-label="Buka pencarian" aria-expanded="false">
+                <i data-feather="search"></i>
+            </button>
+            <button type="button" class="icon-button cart-toggle" id="cart-toggle" aria-label="Buka keranjang" aria-expanded="false">
+                <i data-feather="shopping-cart"></i>
+                <span class="cart-count" aria-live="polite">0</span>
+            </button>
+            <button type="button" class="icon-button" id="hamburger-menu" aria-label="Buka menu" aria-expanded="false">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+
+        <form class="search-box" role="search">
+            <label class="sr-only" for="menu-search">Cari menu</label>
+            <input id="menu-search" type="search" placeholder="Cari menu..." autocomplete="off">
+            <button type="submit" class="icon-button" aria-label="Cari"><i data-feather="search"></i></button>
+        </form>
+
+        <aside class="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+            <div class="drawer-heading">
+                <h2>Keranjang Anda</h2>
+                <button type="button" class="icon-button drawer-close" aria-label="Tutup keranjang"><i data-feather="x"></i></button>
+            </div>
+            <ul class="cart-items" aria-live="polite">
+                <li class="cart-empty">Keranjang masih kosong.</li>
+            </ul>
+            <div class="cart-total"><span>Total</span><strong>Rp0</strong></div>
+            <button type="button" class="checkout-button" disabled>Pesan Sekarang</button>
+        </aside>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Momen libur, seduhan terbaik</p>
+                <h1>Nikmati Hari Libur Dengan <span>Minum Kopi</span></h1>
+                <p>Kopi Kenangan Pagi adalah sebuah kopi kafe yang hanya buka di hari libur untuk menemani hari libur Anda.</p>
+                <a class="button" href="#menu">Beli Sekarang <i data-feather="arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">Cerita di balik setiap cangkir</p>
+                <h2><span>Tentang</span> Kami</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Kopi diseduh dengan penuh perhatian">
+                </div>
+                <div class="about-copy">
+                    <h3>Ruang kecil untuk menikmati waktu</h3>
+                    <p>Kenangan Pagi lahir dari keyakinan sederhana: hari libur terasa lebih istimewa ketika dijalani tanpa terburu-buru, ditemani secangkir kopi yang dibuat dengan sepenuh hati.</p>
+                    <p>Kami memilih biji kopi berkualitas dan menyeduhnya dengan cermat, agar setiap kunjungan menjadi jeda hangat di akhir pekan maupun hari libur Anda.</p>
+                    <a class="text-link" href="#contact">Temukan kami <i data-feather="arrow-up-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu section" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">Dibuat untuk menemani santaimu</p>
+                <h2><span>Menu</span> Kami</h2>
+                <p>Pilihan seduhan dan racikan favorit untuk membuat hari libur terasa lebih hangat.</p>
+            </div>
+            <div class="menu-grid">
+                <article class="menu-card" data-name="Espresso Pagi">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Espresso Pagi" loading="lazy">
+                    <h3>Espresso Pagi</h3><p class="menu-note">Pekat, seimbang, penuh karakter.</p>
+                    <p class="price">Rp22.000</p>
+                    <button class="add-to-cart" type="button" data-name="Espresso Pagi" data-price="22000">Tambah ke Keranjang</button>
+                </article>
+                <article class="menu-card" data-name="Americano Liburan">
+                    <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Americano Liburan" loading="lazy">
+                    <h3>Americano Liburan</h3><p class="menu-note">Espresso dan air, sesederhana itu.</p>
+                    <p class="price">Rp25.000</p>
+                    <button class="add-to-cart" type="button" data-name="Americano Liburan" data-price="25000">Tambah ke Keranjang</button>
+                </article>
+                <article class="menu-card" data-name="Kopi Susu Kenangan">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Kopi Susu Kenangan" loading="lazy">
+                    <h3>Kopi Susu Kenangan</h3><p class="menu-note">Kopi, susu, dan manis yang pas.</p>
+                    <p class="price">Rp28.000</p>
+                    <button class="add-to-cart" type="button" data-name="Kopi Susu Kenangan" data-price="28000">Tambah ke Keranjang</button>
+                </article>
+                <article class="menu-card" data-name="Cappuccino Santai">
+                    <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Cappuccino Santai" loading="lazy">
+                    <h3>Cappuccino Santai</h3><p class="menu-note">Lembut dengan lapisan foam creamy.</p>
+                    <p class="price">Rp30.000</p>
+                    <button class="add-to-cart" type="button" data-name="Cappuccino Santai" data-price="30000">Tambah ke Keranjang</button>
+                </article>
+                <article class="menu-card" data-name="Matcha Latte">
+                    <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Matcha Latte" loading="lazy">
+                    <h3>Matcha Latte</h3><p class="menu-note">Matcha pilihan dengan susu yang halus.</p>
+                    <p class="price">Rp32.000</p>
+                    <button class="add-to-cart" type="button" data-name="Matcha Latte" data-price="32000">Tambah ke Keranjang</button>
+                </article>
+                <article class="menu-card" data-name="Cold Brew Spesial">
+                    <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Cold Brew Spesial" loading="lazy">
+                    <h3>Cold Brew Spesial</h3><p class="menu-note">Diseduh perlahan, segar dan ringan.</p>
+                    <p class="price">Rp30.000</p>
+                    <button class="add-to-cart" type="button" data-name="Cold Brew Spesial" data-price="30000">Tambah ke Keranjang</button>
+                </article>
+            </div>
+            <p class="no-results" hidden>Menu tidak ditemukan. Coba kata kunci lain.</p>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Kami senang mendengar ceritamu</p>
+                <h2><span>Kontak</span> Kami</h2>
+                <p>Mampir untuk menikmati kopi, atau kirimkan pesan untuk menyapa kami.</p>
+            </div>
+            <div class="contact-content">
+                <div class="map-frame">
+                    <iframe title="Peta lokasi kedai kopi Kenangan Pagi" src="https://maps.google.com/maps?q=coffee%20shop%20Indonesia&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
+                <form class="contact-form">
+                    <label for="contact-name">Nama</label>
+                    <input id="contact-name" name="name" type="text" placeholder="Nama Anda" autocomplete="name" required>
+                    <label for="contact-email">Email</label>
+                    <input id="contact-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+                    <label for="contact-phone">Nomor HP</label>
+                    <input id="contact-phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel" required>
+                    <button class="button" type="submit">Kirim Pesan <i data-feather="send"></i></button>
+                    <p class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-links" aria-label="Media sosial">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i data-feather="instagram"></i></a>
+            <a href="https://twitter.com/" aria-label="Twitter"><i data-feather="twitter"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i data-feather="facebook"></i></a>
+        </div>
+        <div class="footer-nav">
+            <a href="#home">Home</a><a href="#about">Tentang Kami</a><a href="#menu">Menu</a><a href="#contact">Kontak</a>
+        </div>
+        <p>Created by <span>Kenangan Pagi</span> | &copy; 2026</p>
+    </footer>
+
+    <script>feather.replace();</script>
+    <script src="js/script.js"></script>
+</body>
+</html>
